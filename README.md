@@ -29,8 +29,6 @@ Interactive webcam hand-tracking drag-and-drop game built with Python, OpenCV, a
 - [Roadmap](#roadmap)
 - [Contributing](#contributing)
 - [License](#license)
-- [Authors and Contact](#authors-and-contact)
-- [Acknowledgements](#acknowledgements)
 
 ## About the Project
 
@@ -179,13 +177,3 @@ Contributions are welcome. To propose a change:
 ## License
 
 Distributed under the MIT License. See [LICENSE](LICENSE) for the full license text.
-
-## Authors and Contact
-
-- **Kavishka Herath** — GitHub: [@Kavi511](https://github.com/Kavi511) | LinkedIn: `[LinkedIn URL]` | Email: `[your-email@example.com]`
-
-## Acknowledgements
-
-- [MediaPipe Hand Landmarker](https://developers.google.com/mediapipe/solutions/vision/hand_landmarker) by Google
-- [OpenCV](https://opencv.org/)
-- `[Placeholder: Add any additional inspirations, tutorials, or contributors]`
