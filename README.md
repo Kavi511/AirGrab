@@ -8,12 +8,6 @@ Interactive webcam hand-tracking drag-and-drop game built with Python, OpenCV, a
 [![MediaPipe](https://img.shields.io/badge/MediaPipe-%3E%3D0.10.30-0097A7.svg)](https://developers.google.com/mediapipe)
 [![Build Status](https://img.shields.io/badge/Build-Placeholder-lightgrey.svg)](https://github.com/Kavi511/AirGrab)
 
-## Screenshots / Demo
-
-![AirGrab Demo](docs/screenshot.png)
-
-> **Live Demo:** None (runs locally as a desktop OpenCV webcam application).
-
 ## Table of Contents
 
 - [About the Project](#about-the-project)
@@ -25,6 +19,10 @@ Interactive webcam hand-tracking drag-and-drop game built with Python, OpenCV, a
   - [Environment Variables](#environment-variables)
   - [Running Locally](#running-locally)
 - [Usage](#usage)
+  - [Run Options](#run-options)
+  - [How to Play](#how-to-play)
+  - [Keyboard Controls](#keyboard-controls)
+  - [Configuration](#configuration)
 - [Project Structure](#project-structure)
 - [Roadmap](#roadmap)
 - [Contributing](#contributing)
